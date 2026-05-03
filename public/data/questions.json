@@ -1,0 +1,1210 @@
+{
+  "total": 45,
+  "questions": [
+    {
+      "id": 1,
+      "text": "Ако при работещ двигател индикаторът на провобуксуващата система (ASR) свети постоянно, това означава че:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/30115.png?quality=3",
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "спирачните накладки са износени",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "има технически проблем в системата",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "системата е готова за използване",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Водач с правоспособност за управление на МПС от категория В има право да управлява и МПС от:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 2,
+      "answers": [
+        {
+          "index": 0,
+          "text": "категория Ткт",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "категория АМ",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "категория В1",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "категория А1",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Този пътен знак:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/23560.png?quality=3",
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "указва, че на следващото кръстовище задължително трябва да се премине направо",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "сигнализира за начало на пътя с предимство",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "предупреждава за кръстовище с път без предимство",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "сигнализира за край на пътя с предимство",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Кой от пътните знаци предупреждава за приближаване към кръстовище с кръгово движение?",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "“Бавнодвижещо” се е пътно превозно средство, което не може да се движи със скорост, по-висока от:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "45 km/h",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "30 km/h",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "40 km/h",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "50 km/h",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "С този опознавателен знак се обозначават:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/1123823629.png?quality=3",
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "всички товарни автомобили",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "товарните автомобили с допустима максимална маса над 3500 kg и дължина над 7 метра",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "товарните автомобили с допустима максимална маса над 3500 kg, като дължината на МПС е без значение",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Кой от пътните знаци означава път с еднопосочно движение след знака?",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "На кой от пътните знаци значението е “Пропусни движещите се по пътя с предимство!”?",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "При тази ситуация, на водача на лекия автомобил е разрешено да пресече единичната прекъсната линия за да спре от другата страна на пътя.",
+      "imageUrl": "https://avtoizpit.com/api/pictures/59734.png?quality=3",
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "правилно",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "неправилно",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "При тази ситуация на кой от автомобилите е разрешено да пресече пътната маркировка?",
+      "imageUrl": "https://avtoizpit.com/api/pictures/60017.png?quality=3",
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "на двата автомобила",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "синия",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "червения",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "За кой от водачите, това положение на тялото и ръцете на регулировчика е сигнал, значението на който е „Преминаването е забранено”?",
+      "imageUrl": "https://avtoizpit.com/api/pictures/36578.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "на синия автомобил",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "на червения автомобил",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "на зеления автомобил",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "на жълтия автомобил",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Мигащата червена светлина или две последователно мигащи една след друга червени светлини означават, че преминаването е:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/44332.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "забранено",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "разрешено",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "На пътища с разрешена скорост за движение, по-висока от 90 km/h, предупредителният светлоотразителен триъгълник се поставя на разстояние от автомобила, не по-малко от:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "30 метра",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "100 метра",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "50 метра",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "150 метра",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "В населено място предупредителният светлоотразителен триъгълник, се поставя:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "в пътната лента, заета от повреденото ППС",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "на разстояние не по-малко от 30 м от повреденото ППС",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "срещу посоката на движение на превозните средства които заобикалят повреденото ППС",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "на тротоара",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "При тази ситуация трябва да се движа:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/59902.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "в лявата пътна лента",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "в дясната пътна лента",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "в по-удобната за мен пътна лента",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "По този път извън населено място водачът трябва да се движи:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/102157.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 2,
+      "answers": [
+        {
+          "index": 0,
+          "text": "в лявата пътна лента винаги, когато е свободна",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "възможно най-вдясно по платното за движение, когато лентите не са очертани с пътна маркировка",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "в дясната пътна  лента, когато лентите са очертани с пътна маркировка",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "в по-удобната за него пътна лента",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "При тази ситуация, за да осигуря безопасността за велосипедиста при изпреварването, е достатъчно само да намаля скоростта.",
+      "imageUrl": "https://avtoizpit.com/api/pictures/58514.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "неправилно",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "правилно",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Когато възникне опасност за движението водачът трябва:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "да намали скоростта",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "да включи аварийните светлини",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "да изключи двигателя",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "в случай на необходимост да спре",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Моля, натиснете старт на видеото, за да се запознаете с въпроса.",
+      "imageUrl": "https://avtoizpit.com/api/videos/32/1.png?quality=3",
+      "isVideo": true,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "Пусни видео",
+          "isCorrect": null
+        },
+        {
+          "index": 1,
+          "text": "Решавай въпроса",
+          "isCorrect": null
+        },
+        {
+          "index": 2,
+          "text": "Може да гледате видеото още \n\t\t\t\t\t\t3\n\t\t\t\t\t\t  път.\n\t\t\t\t\t\t  пъти.",
+          "isCorrect": null
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Водачът на изпреварваното ППС е длъжен :",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 2,
+      "answers": [
+        {
+          "index": 0,
+          "text": "да не увеличава скоростта",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "да намали скоростта",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "да премине плътно вдясно",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "да не пречи на изпреварването",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Завиването в обратна посока на мост е:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "забранено",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "разрешено, без ограничение",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "разрешено, когато видимостта е над 50 метра",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "разрешено, когато широчината на платното за движение е над 12 метра",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Изпреварването на МПС, с изключение на мотопеди и мотоциклети без кош, е забранено:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "на кръстовище на равнозначни пътища",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "пред пешеходна пътека, когато изпреварваното превозно средство закрива видимостта към пешеходната пътека",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "на пътища с двупосочно движение",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "на железопътен прелез без бариери",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Този пътен знак сигнализира, че:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/67460.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "навлизането след него е забранено",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "движението след знака е двупосочно",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "навлизането след него е разрешено, ако пътят е свободен",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "навлизането след него е разрешено във всички случаи",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "При тази ситуация водачът на зеления автомобил трябва:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/68558.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 2,
+      "answers": [
+        {
+          "index": 0,
+          "text": "да пропусне синия автомобил",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "да премине преди синия автомобил",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "да пропусне червения автомобил",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "да премине преди червения автомобил",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "При тази ситуация:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/53658.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "спирам, за да изчакам разрешаващ сигнал от регулировчика",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "спирам, за да пропусна червения автомобил и преминавам след него",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "преминавам преди червения автомобил, защото съм отдясно и се движа по път с предимство",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Редът за преминаване на автомобила и мотоциклета през това кръстовище се определя:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/48275.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "в зависимост от категорията на превозните средства",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "в зависимост от посоката им на движение",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "с правилото за „предимството на дясностоящия”",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "При тази ситуация трябва да пропусна червения автомобил.",
+      "imageUrl": "https://avtoizpit.com/api/pictures/68269.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "правилно",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "неправилно",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Задължен ли е водачът да изключи двигателя при принудително спиране в тунел?",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 2,
+      "answers": [
+        {
+          "index": 0,
+          "text": "не",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "да, когато спирането не е кратковременно",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "да, независимо от причината за спирането и продължителността на спирането",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "да, когато началото на тунела е обозначено с пътен знак",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "При тази ситуация червеният автомобил е с предимство, защото се движи направо.",
+      "imageUrl": "https://avtoizpit.com/api/pictures/68524.png?quality=3",
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "неправилно",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "правилно",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "При движение в тунел с дължина над 500 м, дистанцията между леките автомобили, трябва да е равна на разстоянието, изминавано за две секунди с разрешената скорост на движение.",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "неправилно",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "правилно",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Моля, натиснете старт на видеото, за да се запознаете с въпроса.",
+      "imageUrl": "https://avtoizpit.com/api/videos/48/1.png?quality=3",
+      "isVideo": true,
+      "points": 3,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "Пусни видео",
+          "isCorrect": null
+        },
+        {
+          "index": 1,
+          "text": "Решавай въпроса",
+          "isCorrect": null
+        },
+        {
+          "index": 2,
+          "text": "Може да гледате видеото още \n\t\t\t\t\t\t3\n\t\t\t\t\t\t  път.\n\t\t\t\t\t\t  пъти.",
+          "isCorrect": null
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "При движение по скоростен път на водача е забранено:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "да навлиза в разделителната ивица или да я пресича, включително и на местата, където тя е прекъсната",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "да тегли повредено МПС с твърда връзка",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "да завива в обратна посока",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "да спира пътното превозно средство за престой извън специално обозначените за това места",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "При тази ситуация разположението на автомобила върху платното за движение е:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/41441.png?quality=3",
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "правилно",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "неправилно",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "При тази ситуация:",
+      "imageUrl": "https://avtoizpit.com/api/pictures/41507.png?quality=3",
+      "isVideo": false,
+      "points": 2,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "мога да продължа да се движа в лявата лента, без да изпреварвам червения автомобил",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "ако не мога да изпреваря червения автомобил, трябва да премина в дясната пътна лента",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "мога да използвам най-удобната за мен пътна лента",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "В района на спирка на превозните средства от редовните линии за обществен превоз на пътници, на други превозни средства е разрешено да спират за:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "извършване на товаро-разтоварна дейност",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "качване на пътници, ако не пречат на превозните средства, за които е предназначена спирката",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "слизане на пътници, само ако не пречат на превозните средства, за които е предназначена спирката",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "При теглене с твърда връзка:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "тегленото МПС трябва да бъде с изправна кормилна уредба",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "тегличът трябва да е с дължина от 2 до 4 метра",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "тегличът трябва да е оцветен напречно с червени и бели ивици",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "тегленото МПС трябва да е с изправна спирачна уредба",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Паркирането е забранено:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "на участък от пътя с наклон",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "на надлез",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "в подлез",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "в тунел",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Паркирането на ППС е забранено на кръстовище и на разстояние от него, по-малко от:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 2,
+      "answers": [
+        {
+          "index": 0,
+          "text": "10 метра преди кръстовище",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "5 метра преди кръстовище",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "5 метра след кръстовище",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "10 метра след кръстовище",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Къде по пътищата извън населените места е разрешен престоят?",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 2,
+      "answers": [
+        {
+          "index": 0,
+          "text": "допуска се престой най-вдясно на пътното платно, когато пътният банкет е с недостатъчна широчина",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "извън платното за движение",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "само на специално определените за това места",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "При движение при намалена видимост МПС трябва да бъде:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "с включен авариен сигнал",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "с включени габаритни светлини",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "с включена светлина за осветяване на задната табела с регистрационния номер",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "с включени къси или дълги светлини",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Поддържането на табелите с регистрационните номера на превозното средство чисти и видими е задължение на:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "собственика на МПС",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "водача",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "пътниците",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "Управление на МПС след употреба на упойващо вещество е:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "разрешено, когато се взема по лекарско предписание",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "забранено",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "разрешено, без ограничение",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Движещите се по пътя три- и четириколесни моторни превозни средства трябва да бъдат оборудвани:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 3,
+      "answers": [
+        {
+          "index": 0,
+          "text": "с аптечка",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "с обезопасителен триъгълник",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "с вериги за движение през зимата",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "със светлоотразителна жилетка",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Извършва ли нарушение водач, който при изпреварване принуждава изпреварваното ППС да промени посоката си на движение?",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "не",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "да",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "Данните от статистиката показват, че най-голям брой пътнотранспортни произшествия настъпват:",
+      "imageUrl": null,
+      "isVideo": false,
+      "points": 1,
+      "correctAnswersCount": 1,
+      "answers": [
+        {
+          "index": 0,
+          "text": "в сумрак",
+          "isCorrect": false
+        },
+        {
+          "index": 1,
+          "text": "когато е тъмно",
+          "isCorrect": false
+        },
+        {
+          "index": 2,
+          "text": "при изкуствено осветление",
+          "isCorrect": false
+        },
+        {
+          "index": 3,
+          "text": "през деня",
+          "isCorrect": false
+        }
+      ]
+    }
+  ]
+}
